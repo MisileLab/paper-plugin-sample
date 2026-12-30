@@ -2,7 +2,7 @@ import java.util.*
 
 plugins {
     kotlin("jvm") version "2.4.21"
-    kotlin("plugin.serialization") version "2.4.21"
+    kotlin("plugin.serialization") version "2.5.0"
     id("com.github.johnrengelman.shadow") version "8.1.1"
 }
 
